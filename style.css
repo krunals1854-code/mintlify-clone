@@ -1,0 +1,277 @@
+/* css reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+body {
+  line-height: 1;
+  font-family: Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* variables */
+:root {
+  --primary: #151616;
+  --secondary: #18E299;
+  --bg: #08090A;
+  --text: #FFFFFF;
+  --muted: #6b7280;
+  --radius: 12px;
+  --container: 1200px;
+}
+
+.fix {
+  width: 65%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* navbar */
+nav {
+  position: fixed;
+  top: 0%;
+  display: flex;
+  width: 100%;
+  padding: 5px 20px;
+  height: 53px;
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #FFFFFF;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  color: #FFFFFF;
+}
+
+.links {
+  display: flex;
+  gap: 25px;
+  text-decoration: none;
+  color: #FFFFFF;
+}
+
+.links a {
+  text-decoration: none;
+  color: #FFFFFF;
+}
+
+.btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 50px;
+  -webkit-border-radius: 50px;
+  -moz-border-radius: 50px;
+  -ms-border-radius: 50px;
+  -o-border-radius: 50px;
+}
+
+.ghost {
+  color: #FFFFFF;
+  background-color: #ffffff24;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 50px;
+  -webkit-border-radius: 50px;
+  -moz-border-radius: 50px;
+  -ms-border-radius: 50px;
+  -o-border-radius: 50px;
+}
+
+/* hero section */
+.hero {
+  width: 100%;
+  height: 100vh;
+  background-image: url(./assets/BG.svg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.hero-inner {
+  color: #FFFFFF;
+  padding-top: 150px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+  justify-content: center;
+}
+
+.hero-inner h1 {
+  margin: auto;
+  font-size: 64px;
+  width: 60%;
+}
+
+.hero-inner p {
+  margin: auto;
+  font-size: 18px;
+  width: 40%;
+}
+
+.email-box {
+  display: flex;
+  margin: 0px auto;
+  width: 480px;
+  padding: 8px;
+  border-radius: 40px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+}
+
+/* Input */
+.email-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 2px 4px;
+  color: #e6f0f5;
+  font-size: 18px;
+}
+
+.email-box input::placeholder {
+  color: #c7d6df;
+}
+
+/* Button */
+.email-box button {
+  border: none;
+  padding: 12px 22px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  background: #f2f2f2;
+  color: #1c2b36;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.email-box button:hover {
+  background: #ffffff;
+}
+
+/* card */
+.card-img img {
+  border-radius: 12px;
+}
+
+.partner-inner {
+  margin: 0px auto;
+  color: #FFFFFF;
+  margin-top: 400px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  /* 4 columns */
+  gap: 50px;
+}
+
+.partner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+/* .partner-inner div {
+  border: 1px solid brown;
+  height: 50px;
+  color: #FFFFFF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+} */
+
+.built {
+  margin-top: 200px;
+  text-align: center;
+  width: 32%;
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.inner-card {
+  margin-top: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+
+}
+
+.inner-card div {
+  border: 2px solid #111314;
+  width: 50%;
+  height: 550px;
+  border-radius: 25px;
+}
+
+.inner-card .lhs {
+  background-image: url(./assets/lhs.png);
+}
+
+.inner-card .rhs {
+  background-image: url(./assets/rhs.png);
+}
+
+.card-img {
+  margin-top: 25px;
+  border-radius: 25px;
+  border: 2px solid #111314;
+  margin-bottom: 125px;
+}
+
+.Enterprise {
+  padding: 100px;
+  background-color: #151616;
+  height: 1105px;
+}
+
+.Enterprise-inner {
+  display: flex;
+  justify-content: space-between;
+}
+
+.Enterprise .buttons {
+  height: 100%;
+  display: flex;
+  justify-content: end;
+  align-items: flex-end;
+}
+
+.Build-partnership {
+  margin-top: 30px;
+}
+
+footer {
+  background-color: #151616;
+  border: 0.1px solid rgba(128, 128, 128, 0.34);
+  height: 100%;
+}
+
+.footer-inner {
+  border: 0.1px solid rgba(128, 128, 128, 0.089);
+}
